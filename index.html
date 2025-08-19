@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="container">
+          <a href="#" class="logo">My Portfolio</a>
+          <ul class="nav-links">
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="section about">
+        <div class="container">
+          <h1>About Me</h1>
+          <p>
+            Hello! I am a passionate frontend developer with experience in
+            building responsive and user-friendly websites and applications. I
+            love turning ideas into reality using HTML, CSS, and JavaScript.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills">
+        <div class="container">
+          <h2>Skills</h2>
+          <ul class="skills-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Java</li>
+            <li>C</li>
+            <li>C++</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects">
+        <div class="container">
+          <h2>Projects</h2>
+            <div class="project-cards">
+            <div class="project-card">
+              <h3>Project One</h3>
+              <p>IMAGE GALLERY</p>
+              <a href="../Task1 - functional/Task1.html" class="project-link">View Project</a>
+            </div>
+            <div class="project-card">
+              <h3>Project Two</h3>
+              <p>CALCULATOR</p>
+              <a href="../Task2 - functional/Calculator.html" class="project-link">View Project</a>
+            </div>
+            <div class="project-card">
+              <h3>Project Three</h3>
+              <p>PORTFOLIO</p>
+              <a href="#projects" class="project-link">View Project</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2>Contact</h2>
+          <form id="contact-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>© 2024 My Portfolio. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
